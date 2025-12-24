@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SD1", "SD1\SD1.csproj", "{9203DD31-2D5C-43E7-BDA2-2FA04EC9F404}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SD1_Setup", "SD1_Setup\SD1_Setup.vdproj", "{5F036170-D441-3CDE-8C3C-AAAD7BA4B650}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9203DD31-2D5C-43E7-BDA2-2FA04EC9F404}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9203DD31-2D5C-43E7-BDA2-2FA04EC9F404}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9203DD31-2D5C-43E7-BDA2-2FA04EC9F404}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9203DD31-2D5C-43E7-BDA2-2FA04EC9F404}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F036170-D441-3CDE-8C3C-AAAD7BA4B650}.Debug|Any CPU.ActiveCfg = Debug
+		{5F036170-D441-3CDE-8C3C-AAAD7BA4B650}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {238D440F-3EF1-4D53-9FDD-8425B0EC4F6F}
+	EndGlobalSection
+EndGlobal
